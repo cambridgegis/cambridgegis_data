@@ -7,7 +7,7 @@ CDD_SpecialPermits
 ## Purpose
 Points showing the locations of cases that come before the Planning Board, including Special Permit projects, Affordable Housing Overlay Design Review cases, and Planning Board Advisory Consultation cases.
 ## Last Modified
-10-05-2026
+11-30-2026
 ## Attributes
 |Name|Type Details|Description|
 |----|------------|-----------|
